@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import plist from 'plist';
+import * as plist from 'plist';
 
 import { walkTree, WalkOptions, cpioOrder, WalkEntry } from './walk.js';
 import { cpioStream, newCpioWriteResult } from './cpio-writer.js';
