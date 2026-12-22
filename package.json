@@ -31,7 +31,7 @@
   "dependencies": {
     "debug": "^4.3.4",
     "isbinaryfile": "^4.0.8",
-    "plist": "^3.0.5",
+    "plist": "^5.0.1",
     "semver": "^7.7.1"
   },
   "devDependencies": {
