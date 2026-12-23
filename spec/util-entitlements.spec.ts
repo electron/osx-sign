@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
-import plist from 'plist';
+import * as plist from 'plist';
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
 
 import { ensureAppSandboxEntitlement, preAutoEntitlements } from '../src/util-entitlements.js';
